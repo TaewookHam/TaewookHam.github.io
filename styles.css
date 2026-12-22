@@ -125,6 +125,10 @@ p {
   font-weight: 600;
 }
 
+.plain-list strong > a {
+  font: inherit;
+}
+
 .plain-list span {
   color: var(--muted);
   line-height: 1.6;
